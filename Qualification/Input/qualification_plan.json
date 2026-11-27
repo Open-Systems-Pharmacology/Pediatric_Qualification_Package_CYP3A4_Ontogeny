@@ -3,7 +3,7 @@
     "Projects": [
         {
             "Id": "Alfentanil",
-            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Alfentanil-Model/v3.0/Alfentanil-Model.json",
+            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Alfentanil-Model/v3.1/Alfentanil-Model.json",
             "BuildingBlocks": []
         },
         {
