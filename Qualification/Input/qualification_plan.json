@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.3/schemas/OSP_Qualification_Plan_Schema.json",
+    "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.7/schemas/OSP_Qualification_Plan_Schema.json",
     "Projects": [
         {
             "Id": "Alfentanil",
@@ -13,7 +13,7 @@
         },
         {
             "Id": "Alfentanil-Pediatrics",
-            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Alfentanil-Pediatrics/v2.0/Alfentanil-Pediatrics.json",
+            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Alfentanil-Pediatrics/v2.1/Alfentanil-Pediatrics.json",
             "BuildingBlocks": [
                 {
                     "Type": "Compound",
